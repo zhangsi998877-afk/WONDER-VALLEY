@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>乐享奇境 · 地图布局对比</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:#173f37;background:#f6f3e8;font:16px/1.55 "Microsoft YaHei UI",sans-serif}
+main{width:min(94vw,1420px);margin:auto;padding:2.8vh 0}
+header,nav,.row,footer{display:flex;align-items:center;gap:14px}header{justify-content:space-between;margin-bottom:20px}
+small{color:#317361;letter-spacing:.18em;font-size:12px;font-weight:750}
+h1{font:800 clamp(24px,2.4vw,40px)/1.25 "Microsoft YaHei UI",sans-serif;margin:3px 0 0}
+button,a{cursor:pointer;font:inherit;text-decoration:none;color:inherit;font-weight:600;border:0;border-radius:28px;background:#e1ead9;padding:9px 17px;white-space:nowrap}
+a{background:#ffd166}a:hover,button:hover{filter:brightness(.96)}
+article{display:grid;grid-template-columns:minmax(168px,16%) minmax(0,1fr);gap:22px}
+nav{display:flex;flex-direction:column;align-items:stretch;gap:6px;max-height:76vh;overflow:auto;scrollbar-width:thin}
+nav button{text-align:left;background:transparent;padding:9px 16px;border-radius:14px}nav button[aria-pressed=true]{background:#125f51;color:white}
+nav button span{opacity:.65;margin-right:14px;font-size:13px;font-weight:400;font-variant-numeric:tabular-nums}
+figure{position:relative;margin:0;aspect-ratio:16/9;overflow:hidden;border-radius:18px;background:#243d32;box-shadow:0 8px 24px #4434151e;--pos:40%}
+figure img{width:100%;position:absolute;inset:0}#before{clip-path:inset(0 calc(100% - var(--pos)) 0 0)}
+figure i{position:absolute;left:var(--pos);height:100%;width:3px;background:#fffde6;box-shadow:0 0 6px #1b382f77;transform:translateX(-50%)}
+figure i:after{content:'‹  ›';font:700 26px/38px Arial,sans-serif;white-space:pre;position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);background:#fffde6;width:40px;border-radius:24px;text-align:center}
+figure b{position:absolute;top:14%;padding:5px 14px;font-size:14px;color:#fffdee;border-radius:32px;letter-spacing:.08em;pointer-events:none;background:#263432dc;left:3%}
+figure b+b{background:#11695ae6;left:auto;right:3%}
+input{position:absolute;inset:0;width:100%;height:100%;margin:0;cursor:ew-resize;opacity:0;touch-action:pan-y}
+figure:focus-within{outline:3px solid #e6ac42;outline-offset:3px}
+.row{justify-content:space-between;margin:18px 0 3px;flex-wrap:wrap}.row strong{font-size:22px}.row button{font-size:14px;margin-left:5px}
+p{margin:5px 0;color:#4b675b}footer{font-size:13px;color:#65796f;margin-top:12px}footer a{padding:0;background:none;color:#176557}
+@media(max-width:820px){article{display:flex;flex-direction:column;gap:10px}nav{flex-direction:row;overflow:auto}nav button{background:#e1ead9;padding:7px 12px}header{margin-bottom:12px}nav span{display:none}figure i:after{font-size:18px;width:28px;line-height:28px}figure b{font-size:12px;padding:3px 7px}.row{margin-top:10px}main{padding-top:14px}footer{flex-wrap:wrap}}
+</style></head>
+<body><main>
+<header><div><small>WONDER VALLEY　/　原野</small><h1>乐享奇境 · 地图布局对比</h1></div><a href="../../index.html">进入游戏 ↗</a></header>
+<article><nav aria-label="选择场景"></nav><section>
+<figure><img id="after" alt="本轮实机"><img id="before" alt="上一版实机"><i aria-hidden="true"></i><b>上一版</b><b>本轮</b>
+<input type="range" min="0" max="100" value="40" aria-label="拖动分界线对比两版"></figure>
+<div class="row"><strong></strong><div><button id="older">看上一版</button><button id="newer">看本轮</button></div></div>
+<p aria-live="polite"></p>
+<footer>拖动图片中的分界线，或选中后按左右方向键。部分场景调整了取景和落脚点。<a href="../index.html">全部实机图集 ↗</a></footer>
+</section></article></main>
+<script>
+const scenes=[['01-庭院', '溪湾庭院', '小木屋沿着小路后移，苹果树和河道移到西侧。庭院里可以从远处看到钟楼。'], ['07-溪湾地图', '旅行地图', '看河道、三座桥和环形路网。地图上的棕色地名是三片建造空地。'], ['18-农场', '风车农场', '农场独立在东北的金色山坡下，风车周围留出一大片田野。'], ['20-晨光车站', '晨光车站', '站台搬到东南的开阔地，车厢后方能望见起伏的山丘。'], ['16-苹果树', '苹果树', '苹果树移到河湾东岸。沿着小路向西过桥，就会走进松林。'], ['19-林边灯谷', '林边灯谷', '跨过河流才能抵达西北松林，走近石门后，天色渐渐变暗。'], ['21-小镇广场', '小镇广场', '钟楼和市集独立在北边，摊位后方留出了通往山脚的空地。']]
+const $=s=>document.querySelector(s),bar=$('input'),frame=$('figure')
+function split(n){
+ bar.value=n;frame.style.setProperty('--pos',n+'%')
+ $('figure b').hidden=n<20;$('figure b+b').hidden=n>80
+}
+function select(i){
+ const [key,label,desc,alt]=scenes[i]
+ $('#before').src='上一版/'+key+'.jpg'
+ $('#after').src=alt?alt+'.jpg':'../全场景/'+key+'.jpg'
+ $('strong').textContent=label;$('p').textContent=desc
+ document.querySelectorAll('nav button').forEach((b,j)=>b.setAttribute('aria-pressed',i===j))
+ split(40)
+}
+scenes.forEach((s,i)=>{
+ const b=document.createElement('button')
+ b.innerHTML='<span>'+String(i+1).padStart(2,'0')+'</span>'+s[1]
+ b.onclick=()=>select(i);$('nav').append(b)
+})
+bar.oninput=()=>split(Number(bar.value));$('#older').onclick=()=>split(100);$('#newer').onclick=()=>split(0)
+select(0)
+</script></body></html>
