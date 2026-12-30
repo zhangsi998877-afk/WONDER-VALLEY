@@ -1,0 +1,358 @@
+OK [42.84ms] parts=178
+- armL_sleeveRoll_71: V=226 F=224 WT=ok NM=0 B=0 g=0 vol=0.00153 bbox=[-0.32,-0.09,0.79]..[-0.15,0.09,0.86] size=[0.17,0.18,0.08]
+  tags: bottom(16) loft(192) top(16)
+- armL_sleeve_70: V=418 F=416 WT=ok NM=0 B=0 g=0 vol=0.00532 bbox=[-0.32,-0.09,0.81]..[-0.11,0.09,1.07] size=[0.21,0.18,0.26]
+  tags: bottom(16) loft(384) top(16)
+- armR_sleeveRoll_98: V=226 F=224 WT=ok NM=0 B=0 g=0 vol=0.00153 bbox=[0.15,-0.09,0.79]..[0.32,0.09,0.86] size=[0.17,0.18,0.08]
+  tags: bottom(16) loft(192) top(16)
+- armR_sleeve_97: V=418 F=416 WT=ok NM=0 B=0 g=0 vol=0.00532 bbox=[0.11,-0.09,0.81]..[0.32,0.09,1.07] size=[0.21,0.18,0.26]
+  tags: bottom(16) loft(384) top(16)
+- bag_belt_141: V=48 F=62 WT=ok NM=0 B=0 g=0 vol=1.70e-4 bbox=[-0.14,0.34,0.67]..[-0.10,0.36,0.92] size=[0.04,0.02,0.25]
+  tags: back(1) bevel(24) bevel_corner(32) bottom(1) front(1) left(1) right(1) top(1)
+- bag_belt_155: V=48 F=62 WT=ok NM=0 B=0 g=0 vol=1.70e-4 bbox=[0.10,0.34,0.67]..[0.14,0.36,0.92] size=[0.04,0.02,0.25]
+  tags: back(1) bevel(24) bevel_corner(32) bottom(1) front(1) left(1) right(1) top(1)
+- bag_buckle_142: V=48 F=62 WT=ok NM=0 B=0 g=0 vol=6.92e-5 bbox=[-0.15,0.36,0.75]..[-0.09,0.38,0.81] size=[0.07,0.02,0.06]
+  tags: back(1) bevel(24) bevel_corner(32) bottom(1) front(1) left(1) right(1) top(1)
+- bag_buckle_156: V=48 F=62 WT=ok NM=0 B=0 g=0 vol=6.92e-5 bbox=[0.09,0.36,0.75]..[0.15,0.38,0.81] size=[0.07,0.02,0.06]
+  tags: back(1) bevel(24) bevel_corner(32) bottom(1) front(1) left(1) right(1) top(1)
+- bag_charm_177: V=86 F=96 WT=ok NM=0 B=0 g=0 vol=1.98e-4 bbox=[0.20,0.23,0.60]..[0.27,0.29,0.69] size=[0.07,0.07,0.09]
+  tags: surface(96)
+- bag_front_137: V=48 F=62 WT=ok NM=0 B=0 g=0 vol=0.00236 bbox=[-0.16,0.28,0.64]..[0.16,0.34,0.79] size=[0.32,0.06,0.15]
+  tags: back(1) bevel(24) bevel_corner(32) bottom(1) front(1) left(1) right(1) top(1)
+- bag_gold_167: V=242 F=260 WT=ok NM=0 B=0 g=0 vol=3.79e-5 bbox=[-0.04,0.36,0.88]..[0.04,0.38,0.97] size=[0.07,0.01,0.08]
+  tags: surface(260)
+- bag_inset_143: V=48 F=62 WT=ok NM=0 B=0 g=0 vol=9.80e-6 bbox=[-0.14,0.37,0.76]..[-0.10,0.38,0.80] size=[0.04,0.01,0.03]
+  tags: back(1) bevel(24) bevel_corner(32) bottom(1) front(1) left(1) right(1) top(1)
+- bag_inset_157: V=48 F=62 WT=ok NM=0 B=0 g=0 vol=9.80e-6 bbox=[0.10,0.37,0.76]..[0.14,0.38,0.80] size=[0.04,0.01,0.03]
+  tags: back(1) bevel(24) bevel_corner(32) bottom(1) front(1) left(1) right(1) top(1)
+- bag_lidEdge_135: V=48 F=62 WT=ok NM=0 B=0 g=0 vol=0.00751 bbox=[-0.21,0.26,0.79]..[0.21,0.34,1.03] size=[0.41,0.09,0.24]
+  tags: back(1) bevel(24) bevel_corner(32) bottom(1) front(1) left(1) right(1) top(1)
+- bag_lid_136: V=48 F=62 WT=ok NM=0 B=0 g=0 vol=0.00651 bbox=[-0.20,0.27,0.81]..[0.20,0.35,1.03] size=[0.41,0.08,0.22]
+  tags: back(1) bevel(24) bevel_corner(32) bottom(1) front(1) left(1) right(1) top(1)
+- bag_loop_130: V=48 F=62 WT=ok NM=0 B=0 g=0 vol=6.61e-5 bbox=[-0.24,0.19,0.73]..[-0.20,0.24,0.77] size=[0.04,0.05,0.04]
+  tags: back(1) bevel(24) bevel_corner(32) bottom(1) front(1) left(1) right(1) top(1)
+- bag_loop_132: V=48 F=62 WT=ok NM=0 B=0 g=0 vol=6.61e-5 bbox=[0.20,0.19,0.73]..[0.24,0.24,0.77] size=[0.04,0.05,0.04]
+  tags: back(1) bevel(24) bevel_corner(32) bottom(1) front(1) left(1) right(1) top(1)
+- bag_pin_144: V=48 F=62 WT=ok NM=0 B=0 g=0 vol=1.53e-6 bbox=[-0.13,0.38,0.78]..[-0.12,0.39,0.81] size=[0.01,0.01,0.03]
+  tags: back(1) bevel(24) bevel_corner(32) bottom(1) front(1) left(1) right(1) top(1)
+- bag_pin_158: V=48 F=62 WT=ok NM=0 B=0 g=0 vol=1.53e-6 bbox=[0.12,0.38,0.78]..[0.13,0.39,0.81] size=[0.01,0.01,0.03]
+  tags: back(1) bevel(24) bevel_corner(32) bottom(1) front(1) left(1) right(1) top(1)
+- bag_ray_168: V=34 F=40 WT=ok NM=0 B=0 g=0 vol=2.23e-6 bbox=[-0.01,0.35,0.98]..[0.01,0.36,1.02] size=[0.01,0.01,0.04]
+  tags: surface(40)
+- bag_ray_169: V=34 F=40 WT=ok NM=0 B=0 g=0 vol=2.23e-6 bbox=[0.03,0.35,0.96]..[0.06,0.36,0.99] size=[0.02,0.01,0.03]
+  tags: surface(40)
+- bag_ray_170: V=34 F=40 WT=ok NM=0 B=0 g=0 vol=2.23e-6 bbox=[0.05,0.35,0.92]..[0.08,0.36,0.93] size=[0.03,0.01,0.02]
+  tags: surface(40)
+- bag_ray_171: V=34 F=40 WT=ok NM=0 B=0 g=0 vol=2.23e-6 bbox=[0.03,0.35,0.86]..[0.06,0.36,0.89] size=[0.02,0.01,0.03]
+  tags: surface(40)
+- bag_ray_172: V=34 F=40 WT=ok NM=0 B=0 g=0 vol=2.23e-6 bbox=[-0.01,0.35,0.83]..[0.01,0.36,0.87] size=[0.01,0.01,0.04]
+  tags: surface(40)
+- bag_ray_173: V=34 F=40 WT=ok NM=0 B=0 g=0 vol=2.23e-6 bbox=[-0.06,0.35,0.86]..[-0.03,0.36,0.89] size=[0.02,0.01,0.03]
+  tags: surface(40)
+- bag_ray_174: V=34 F=40 WT=ok NM=0 B=0 g=0 vol=2.23e-6 bbox=[-0.08,0.35,0.92]..[-0.05,0.36,0.93] size=[0.03,0.01,0.02]
+  tags: surface(40)
+- bag_ray_175: V=34 F=40 WT=ok NM=0 B=0 g=0 vol=2.23e-6 bbox=[-0.06,0.35,0.96]..[-0.03,0.36,0.99] size=[0.02,0.01,0.03]
+  tags: surface(40)
+- bag_rivet_145: V=86 F=96 WT=ok NM=0 B=0 g=0 vol=2.12e-6 bbox=[-0.13,0.36,0.69]..[-0.11,0.38,0.71] size=[0.02,0.02,0.02]
+  tags: surface(96)
+- bag_rivet_159: V=86 F=96 WT=ok NM=0 B=0 g=0 vol=2.12e-6 bbox=[0.11,0.36,0.69]..[0.13,0.38,0.71] size=[0.02,0.02,0.02]
+  tags: surface(96)
+- bag_satchel_134: V=48 F=62 WT=ok NM=0 B=0 g=0 vol=0.031 bbox=[-0.20,0.12,0.58]..[0.20,0.32,1.02] size=[0.39,0.20,0.44]
+  tags: back(1) bevel(24) bevel_corner(32) bottom(1) front(1) left(1) right(1) top(1)
+- bag_sideFlap_139: V=48 F=62 WT=ok NM=0 B=0 g=0 vol=6.29e-4 bbox=[-0.24,0.14,0.74]..[-0.17,0.28,0.83] size=[0.07,0.14,0.09]
+  tags: back(1) bevel(24) bevel_corner(32) bottom(1) front(1) left(1) right(1) top(1)
+- bag_sideFlap_153: V=48 F=62 WT=ok NM=0 B=0 g=0 vol=6.29e-4 bbox=[0.17,0.14,0.74]..[0.24,0.28,0.83] size=[0.07,0.14,0.09]
+  tags: back(1) bevel(24) bevel_corner(32) bottom(1) front(1) left(1) right(1) top(1)
+- bag_side_138: V=48 F=62 WT=ok NM=0 B=0 g=0 vol=0.00157 bbox=[-0.23,0.15,0.63]..[-0.15,0.27,0.83] size=[0.08,0.12,0.21]
+  tags: back(1) bevel(24) bevel_corner(32) bottom(1) front(1) left(1) right(1) top(1)
+- bag_side_152: V=48 F=62 WT=ok NM=0 B=0 g=0 vol=0.00157 bbox=[0.15,0.15,0.63]..[0.23,0.27,0.83] size=[0.08,0.12,0.21]
+  tags: back(1) bevel(24) bevel_corner(32) bottom(1) front(1) left(1) right(1) top(1)
+- bag_stitch_146: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=1.45e-7 bbox=[-0.03,0.35,0.83]..[-0.01,0.35,0.83] size=[0.01,0.00,0.00]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- bag_stitch_147: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=1.45e-7 bbox=[-0.05,0.35,0.83]..[-0.04,0.35,0.83] size=[0.01,0.00,0.00]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- bag_stitch_148: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=1.45e-7 bbox=[-0.08,0.35,0.83]..[-0.07,0.35,0.83] size=[0.01,0.00,0.00]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- bag_stitch_149: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=1.45e-7 bbox=[-0.11,0.35,0.83]..[-0.09,0.35,0.83] size=[0.01,0.00,0.00]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- bag_stitch_150: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=1.45e-7 bbox=[-0.13,0.35,0.83]..[-0.12,0.35,0.83] size=[0.01,0.00,0.00]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- bag_stitch_151: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=1.45e-7 bbox=[-0.16,0.35,0.83]..[-0.15,0.35,0.83] size=[0.01,0.00,0.00]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- bag_stitch_160: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=1.45e-7 bbox=[0.01,0.35,0.83]..[0.03,0.35,0.83] size=[0.01,0.00,0.00]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- bag_stitch_161: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=1.45e-7 bbox=[0.04,0.35,0.83]..[0.05,0.35,0.83] size=[0.01,0.00,0.00]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- bag_stitch_162: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=1.45e-7 bbox=[0.07,0.35,0.83]..[0.08,0.35,0.83] size=[0.01,0.00,0.00]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- bag_stitch_163: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=1.45e-7 bbox=[0.09,0.35,0.83]..[0.11,0.35,0.83] size=[0.01,0.00,0.00]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- bag_stitch_164: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=1.45e-7 bbox=[0.12,0.35,0.83]..[0.13,0.35,0.83] size=[0.01,0.00,0.00]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- bag_stitch_165: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=1.45e-7 bbox=[0.15,0.35,0.83]..[0.16,0.35,0.83] size=[0.01,0.00,0.00]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- bag_strap_140: V=48 F=62 WT=ok NM=0 B=0 g=0 vol=2.67e-4 bbox=[-0.15,0.33,0.66]..[-0.10,0.36,0.92] size=[0.05,0.02,0.26]
+  tags: back(1) bevel(24) bevel_corner(32) bottom(1) front(1) left(1) right(1) top(1)
+- bag_strap_154: V=48 F=62 WT=ok NM=0 B=0 g=0 vol=2.67e-4 bbox=[0.10,0.33,0.66]..[0.15,0.36,0.92] size=[0.05,0.02,0.26]
+  tags: back(1) bevel(24) bevel_corner(32) bottom(1) front(1) left(1) right(1) top(1)
+- bag_sun_166: V=242 F=260 WT=ok NM=0 B=0 g=0 vol=9.97e-5 bbox=[-0.04,0.35,0.87]..[0.04,0.37,0.98] size=[0.09,0.02,0.10]
+  tags: surface(260)
+- bag_tie_176: V=88 F=82 WT=ok NM=0 B=0 g=0 vol=1.36e-5 bbox=[0.19,0.25,0.68]..[0.24,0.27,0.83] size=[0.05,0.02,0.15]
+  tags: cap_end(1) cap_start(1) sweep(80)
+- bag_trim_129: V=48 F=62 WT=ok NM=0 B=0 g=0 vol=3.51e-5 bbox=[-0.17,0.29,0.65]..[-0.16,0.32,0.75] size=[0.01,0.03,0.10]
+  tags: back(1) bevel(24) bevel_corner(32) bottom(1) front(1) left(1) right(1) top(1)
+- bag_trim_131: V=48 F=62 WT=ok NM=0 B=0 g=0 vol=3.51e-5 bbox=[0.16,0.29,0.65]..[0.17,0.32,0.75] size=[0.01,0.03,0.10]
+  tags: back(1) bevel(24) bevel_corner(32) bottom(1) front(1) left(1) right(1) top(1)
+- bag_welt_133: V=48 F=62 WT=ok NM=0 B=0 g=0 vol=0.031 bbox=[-0.20,0.11,0.58]..[0.20,0.30,1.03] size=[0.40,0.19,0.45]
+  tags: back(1) bevel(24) bevel_corner(32) bottom(1) front(1) left(1) right(1) top(1)
+- body_anorak_53: V=2402 F=2400 WT=ok NM=0 B=0 g=0 vol=0.041 bbox=[-0.21,-0.15,0.62]..[0.21,0.15,1.11] size=[0.41,0.30,0.49]
+  tags: bottom(80) loft(2240) top(80)
+- body_badge_126: V=86 F=96 WT=ok NM=0 B=0 g=0 vol=4.01e-5 bbox=[-0.13,-0.14,0.91]..[-0.06,-0.12,0.98] size=[0.07,0.02,0.08]
+  tags: surface(96)
+- body_brassLoop_60: V=48 F=62 WT=ok NM=0 B=0 g=0 vol=4.16e-5 bbox=[-0.19,-0.14,0.84]..[-0.12,-0.12,0.89] size=[0.06,0.02,0.05]
+  tags: back(1) bevel(24) bevel_corner(32) bottom(1) front(1) left(1) right(1) top(1)
+- body_brassLoop_65: V=48 F=62 WT=ok NM=0 B=0 g=0 vol=4.16e-5 bbox=[0.12,-0.14,0.84]..[0.19,-0.12,0.89] size=[0.06,0.02,0.05]
+  tags: back(1) bevel(24) bevel_corner(32) bottom(1) front(1) left(1) right(1) top(1)
+- body_collar_56: V=88 F=82 WT=ok NM=0 B=0 g=0 vol=0.00258 bbox=[-0.20,-0.16,1.00]..[0.16,0.07,1.13] size=[0.36,0.23,0.14]
+  tags: cap_end(1) cap_start(1) sweep(80)
+- body_cord_57: V=88 F=82 WT=ok NM=0 B=0 g=0 vol=1.56e-5 bbox=[-0.06,-0.17,0.87]..[-0.04,-0.13,1.05] size=[0.02,0.04,0.18]
+  tags: cap_end(1) cap_start(1) sweep(80)
+- body_cord_62: V=88 F=82 WT=ok NM=0 B=0 g=0 vol=1.25e-5 bbox=[0.04,-0.17,0.91]..[0.06,-0.13,1.05] size=[0.02,0.04,0.15]
+  tags: cap_end(1) cap_start(1) sweep(80)
+- body_hips_69: V=226 F=224 WT=ok NM=0 B=0 g=0 vol=0.010 bbox=[-0.18,-0.13,0.53]..[0.18,0.13,0.70] size=[0.36,0.27,0.17]
+  tags: bottom(16) loft(192) top(16)
+- body_hood_55: V=1762 F=1760 WT=ok NM=0 B=0 g=0 vol=0.015 bbox=[-0.22,-0.06,0.88]..[0.22,0.23,1.13] size=[0.44,0.30,0.25]
+  tags: bottom(80) loft(1600) top(80)
+- body_hook_123: V=88 F=82 WT=ok NM=0 B=0 g=0 vol=2.50e-5 bbox=[-0.17,-0.16,0.71]..[-0.14,-0.11,0.93] size=[0.03,0.05,0.22]
+  tags: cap_end(1) cap_start(1) sweep(80)
+- body_hook_125: V=88 F=82 WT=ok NM=0 B=0 g=0 vol=2.50e-5 bbox=[0.14,-0.16,0.71]..[0.17,-0.11,0.93] size=[0.03,0.05,0.22]
+  tags: cap_end(1) cap_start(1) sweep(80)
+- body_jade_127: V=86 F=96 WT=ok NM=0 B=0 g=0 vol=2.10e-5 bbox=[-0.12,-0.14,0.91]..[-0.07,-0.13,0.98] size=[0.05,0.01,0.06]
+  tags: surface(96)
+- body_keeper_61: V=48 F=62 WT=ok NM=0 B=0 g=0 vol=5.86e-6 bbox=[-0.17,-0.14,0.85]..[-0.13,-0.13,0.88] size=[0.04,0.01,0.03]
+  tags: back(1) bevel(24) bevel_corner(32) bottom(1) front(1) left(1) right(1) top(1)
+- body_keeper_66: V=48 F=62 WT=ok NM=0 B=0 g=0 vol=5.86e-6 bbox=[0.13,-0.14,0.85]..[0.17,-0.13,0.88] size=[0.04,0.01,0.03]
+  tags: back(1) bevel(24) bevel_corner(32) bottom(1) front(1) left(1) right(1) top(1)
+- body_neck_52: V=226 F=224 WT=ok NM=0 B=0 g=0 vol=0.00472 bbox=[-0.09,-0.10,1.04]..[0.09,0.10,1.25] size=[0.19,0.20,0.21]
+  tags: bottom(16) loft(192) top(16)
+- body_needle_128: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=1.61e-6 bbox=[-0.11,-0.14,0.92]..[-0.08,-0.14,0.97] size=[0.03,0.00,0.04]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- body_ribbing_54: V=226 F=224 WT=ok NM=0 B=0 g=0 vol=0.00533 bbox=[-0.19,-0.14,0.62]..[0.19,0.14,0.69] size=[0.38,0.29,0.07]
+  tags: bottom(16) loft(192) top(16)
+- body_strap_59: V=136 F=130 WT=ok NM=0 B=0 g=0 vol=8.67e-4 bbox=[-0.19,-0.14,0.69]..[-0.12,0.21,1.07] size=[0.07,0.35,0.39]
+  tags: cap_end(1) cap_start(1) sweep(128)
+- body_strap_64: V=136 F=130 WT=ok NM=0 B=0 g=0 vol=8.67e-4 bbox=[0.12,-0.14,0.69]..[0.19,0.21,1.07] size=[0.07,0.35,0.39]
+  tags: cap_end(1) cap_start(1) sweep(128)
+- body_toggle_58: V=86 F=96 WT=ok NM=0 B=0 g=0 vol=1.19e-5 bbox=[-0.07,-0.17,0.85]..[-0.05,-0.15,0.90] size=[0.02,0.02,0.05]
+  tags: surface(96)
+- body_toggle_63: V=86 F=96 WT=ok NM=0 B=0 g=0 vol=1.19e-5 bbox=[0.05,-0.17,0.89]..[0.07,-0.15,0.93] size=[0.02,0.02,0.05]
+  tags: surface(96)
+- body_trim_122: V=88 F=82 WT=ok NM=0 B=0 g=0 vol=4.09e-6 bbox=[-0.13,-0.15,0.73]..[-0.08,-0.13,0.81] size=[0.05,0.02,0.08]
+  tags: cap_end(1) cap_start(1) sweep(80)
+- body_trim_124: V=88 F=82 WT=ok NM=0 B=0 g=0 vol=4.09e-6 bbox=[0.08,-0.15,0.73]..[0.13,-0.13,0.81] size=[0.05,0.02,0.08]
+  tags: cap_end(1) cap_start(1) sweep(80)
+- body_zip_67: V=88 F=82 WT=ok NM=0 B=0 g=0 vol=4.23e-5 bbox=[-0.01,-0.16,0.65]..[0.01,-0.14,1.02] size=[0.01,0.02,0.37]
+  tags: cap_end(1) cap_start(1) sweep(80)
+- body_zipper_68: V=48 F=62 WT=ok NM=0 B=0 g=0 vol=7.85e-6 bbox=[-0.01,-0.16,0.93]..[0.01,-0.15,0.99] size=[0.02,0.01,0.05]
+  tags: back(1) bevel(24) bevel_corner(32) bottom(1) front(1) left(1) right(1) top(1)
+- eyeL_glint_8: V=86 F=96 WT=ok NM=0 B=0 g=0 vol=4.18e-6 bbox=[-0.16,-0.35,1.41]..[-0.13,-0.34,1.44] size=[0.03,0.01,0.03]
+  tags: surface(96)
+- eyeL_glint_9: V=86 F=96 WT=ok NM=0 B=0 g=0 vol=6.50e-7 bbox=[-0.12,-0.34,1.37]..[-0.11,-0.33,1.38] size=[0.01,0.01,0.01]
+  tags: surface(96)
+- eyeL_honey_6: V=242 F=260 WT=ok NM=0 B=0 g=0 vol=6.92e-5 bbox=[-0.17,-0.33,1.34]..[-0.09,-0.30,1.43] size=[0.08,0.03,0.08]
+  tags: surface(260)
+- eyeL_iris_5: V=362 F=384 WT=ok NM=0 B=0 g=0 vol=2.29e-4 bbox=[-0.18,-0.33,1.34]..[-0.08,-0.28,1.46] size=[0.10,0.05,0.11]
+  tags: surface(384)
+- eyeL_lash_10: V=120 F=114 WT=ok NM=0 B=0 g=0 vol=3.38e-5 bbox=[-0.22,-0.33,1.40]..[-0.06,-0.25,1.47] size=[0.16,0.07,0.07]
+  tags: cap_end(1) cap_start(1) sweep(112)
+- eyeL_pupil_7: V=242 F=260 WT=ok NM=0 B=0 g=0 vol=6.32e-5 bbox=[-0.16,-0.34,1.36]..[-0.09,-0.31,1.45] size=[0.07,0.03,0.09]
+  tags: surface(260)
+- eyeL_white_4: V=362 F=384 WT=ok NM=0 B=0 g=0 vol=4.34e-4 bbox=[-0.20,-0.33,1.34]..[-0.06,-0.26,1.46] size=[0.14,0.07,0.12]
+  tags: surface(384)
+- eyeR_glint_22: V=86 F=96 WT=ok NM=0 B=0 g=0 vol=4.18e-6 bbox=[0.10,-0.34,1.41]..[0.13,-0.33,1.44] size=[0.03,0.01,0.03]
+  tags: surface(96)
+- eyeR_glint_23: V=86 F=96 WT=ok NM=0 B=0 g=0 vol=6.50e-7 bbox=[0.15,-0.33,1.37]..[0.16,-0.32,1.38] size=[0.01,0.01,0.01]
+  tags: surface(96)
+- eyeR_honey_20: V=242 F=260 WT=ok NM=0 B=0 g=0 vol=6.92e-5 bbox=[0.09,-0.33,1.34]..[0.17,-0.30,1.43] size=[0.08,0.03,0.08]
+  tags: surface(260)
+- eyeR_iris_19: V=362 F=384 WT=ok NM=0 B=0 g=0 vol=2.29e-4 bbox=[0.08,-0.33,1.34]..[0.18,-0.28,1.46] size=[0.10,0.05,0.11]
+  tags: surface(384)
+- eyeR_lash_24: V=120 F=114 WT=ok NM=0 B=0 g=0 vol=3.38e-5 bbox=[0.06,-0.33,1.40]..[0.22,-0.25,1.47] size=[0.16,0.07,0.07]
+  tags: cap_end(1) cap_start(1) sweep(112)
+- eyeR_pupil_21: V=242 F=260 WT=ok NM=0 B=0 g=0 vol=6.32e-5 bbox=[0.09,-0.34,1.36]..[0.16,-0.31,1.45] size=[0.07,0.03,0.09]
+  tags: surface(260)
+- eyeR_white_18: V=362 F=384 WT=ok NM=0 B=0 g=0 vol=4.34e-4 bbox=[0.06,-0.33,1.34]..[0.20,-0.26,1.46] size=[0.14,0.07,0.12]
+  tags: surface(384)
+- foreL_band_79: V=86 F=96 WT=ok NM=0 B=0 g=0 vol=3.52e-4 bbox=[-0.34,-0.09,0.62]..[-0.23,0.03,0.68] size=[0.11,0.12,0.06]
+  tags: surface(96)
+- foreL_finger_74: V=34 F=40 WT=ok NM=0 B=0 g=0 vol=5.67e-5 bbox=[-0.31,-0.11,0.49]..[-0.27,-0.08,0.57] size=[0.04,0.04,0.09]
+  tags: surface(40)
+- foreL_finger_75: V=34 F=40 WT=ok NM=0 B=0 g=0 vol=5.67e-5 bbox=[-0.32,-0.09,0.48]..[-0.27,-0.05,0.57] size=[0.04,0.04,0.09]
+  tags: surface(40)
+- foreL_finger_76: V=34 F=40 WT=ok NM=0 B=0 g=0 vol=5.67e-5 bbox=[-0.32,-0.06,0.48]..[-0.28,-0.03,0.57] size=[0.04,0.04,0.09]
+  tags: surface(40)
+- foreL_finger_77: V=34 F=40 WT=ok NM=0 B=0 g=0 vol=4.13e-5 bbox=[-0.32,-0.04,0.50]..[-0.28,-0.00,0.56] size=[0.04,0.04,0.06]
+  tags: surface(40)
+- foreL_palm_73: V=86 F=96 WT=ok NM=0 B=0 g=0 vol=6.97e-4 bbox=[-0.35,-0.11,0.50]..[-0.25,0.00,0.64] size=[0.09,0.11,0.14]
+  tags: surface(96)
+- foreL_thumb_78: V=86 F=96 WT=ok NM=0 B=0 g=0 vol=1.02e-4 bbox=[-0.29,-0.12,0.52]..[-0.24,-0.07,0.60] size=[0.05,0.05,0.08]
+  tags: surface(96)
+- foreL_watch_80: V=86 F=96 WT=ok NM=0 B=0 g=0 vol=7.61e-5 bbox=[-0.34,-0.07,0.62]..[-0.31,-0.00,0.69] size=[0.03,0.07,0.07]
+  tags: surface(96)
+- foreL_wrist_72: V=290 F=288 WT=ok NM=0 B=0 g=0 vol=0.00205 bbox=[-0.33,-0.09,0.57]..[-0.19,0.06,0.83] size=[0.14,0.14,0.26]
+  tags: bottom(16) loft(256) top(16)
+- foreR_finger_101: V=34 F=40 WT=ok NM=0 B=0 g=0 vol=5.67e-5 bbox=[0.27,-0.11,0.49]..[0.31,-0.08,0.57] size=[0.04,0.04,0.09]
+  tags: surface(40)
+- foreR_finger_102: V=34 F=40 WT=ok NM=0 B=0 g=0 vol=5.67e-5 bbox=[0.27,-0.09,0.48]..[0.32,-0.05,0.57] size=[0.04,0.04,0.09]
+  tags: surface(40)
+- foreR_finger_103: V=34 F=40 WT=ok NM=0 B=0 g=0 vol=5.67e-5 bbox=[0.28,-0.06,0.48]..[0.32,-0.03,0.57] size=[0.04,0.04,0.09]
+  tags: surface(40)
+- foreR_finger_104: V=34 F=40 WT=ok NM=0 B=0 g=0 vol=4.13e-5 bbox=[0.28,-0.04,0.50]..[0.32,-0.00,0.56] size=[0.04,0.04,0.06]
+  tags: surface(40)
+- foreR_palm_100: V=86 F=96 WT=ok NM=0 B=0 g=0 vol=6.97e-4 bbox=[0.25,-0.11,0.50]..[0.35,0.00,0.64] size=[0.09,0.11,0.14]
+  tags: surface(96)
+- foreR_thumb_105: V=86 F=96 WT=ok NM=0 B=0 g=0 vol=1.02e-4 bbox=[0.24,-0.12,0.52]..[0.29,-0.07,0.60] size=[0.05,0.05,0.08]
+  tags: surface(96)
+- foreR_wrist_99: V=290 F=288 WT=ok NM=0 B=0 g=0 vol=0.00205 bbox=[0.19,-0.09,0.57]..[0.33,0.06,0.83] size=[0.14,0.14,0.26]
+  tags: bottom(16) loft(256) top(16)
+- head_brow_11: V=88 F=82 WT=ok NM=0 B=0 g=0 vol=6.00e-5 bbox=[-0.21,-0.31,1.50]..[-0.07,-0.24,1.54] size=[0.14,0.08,0.04]
+  tags: cap_end(1) cap_start(1) sweep(80)
+- head_brow_25: V=88 F=82 WT=ok NM=0 B=0 g=0 vol=6.00e-5 bbox=[0.07,-0.31,1.50]..[0.21,-0.24,1.54] size=[0.14,0.08,0.04]
+  tags: cap_end(1) cap_start(1) sweep(80)
+- head_cap_32: V=3810 F=3808 WT=ok NM=0 B=0 g=0 vol=0.174 bbox=[-0.38,-0.29,1.21]..[0.38,0.37,1.88] size=[0.76,0.66,0.67]
+  tags: bottom(112) loft(3584) top(112)
+- head_concha_16: V=86 F=96 WT=ok NM=0 B=0 g=0 vol=8.89e-5 bbox=[0.32,-0.05,1.33]..[0.39,-0.02,1.43] size=[0.07,0.03,0.10]
+  tags: surface(96)
+- head_concha_2: V=86 F=96 WT=ok NM=0 B=0 g=0 vol=8.89e-5 bbox=[-0.39,-0.05,1.33]..[-0.32,-0.02,1.43] size=[0.07,0.03,0.10]
+  tags: surface(96)
+- head_ear_1: V=162 F=176 WT=ok NM=0 B=0 g=0 vol=0.00107 bbox=[-0.40,-0.04,1.30]..[-0.28,0.06,1.46] size=[0.12,0.10,0.16]
+  tags: surface(176)
+- head_ear_15: V=162 F=176 WT=ok NM=0 B=0 g=0 vol=0.00107 bbox=[0.28,-0.04,1.30]..[0.40,0.06,1.46] size=[0.12,0.10,0.16]
+  tags: surface(176)
+- head_face_0: V=6626 F=6624 WT=ok NM=0 B=0 g=0 vol=0.179 bbox=[-0.35,-0.31,1.14]..[0.35,0.32,1.82] size=[0.70,0.63,0.68]
+  tags: bottom(144) loft(6336) top(144)
+- head_freckle_12: V=86 F=96 WT=ok NM=0 B=0 g=0 vol=3.27e-7 bbox=[-0.17,-0.28,1.32]..[-0.17,-0.27,1.33] size=[0.01,0.01,0.01]
+  tags: surface(96)
+- head_freckle_13: V=86 F=96 WT=ok NM=0 B=0 g=0 vol=3.27e-7 bbox=[-0.20,-0.27,1.33]..[-0.19,-0.26,1.34] size=[0.01,0.01,0.01]
+  tags: surface(96)
+- head_freckle_14: V=86 F=96 WT=ok NM=0 B=0 g=0 vol=3.27e-7 bbox=[-0.23,-0.25,1.32]..[-0.22,-0.24,1.33] size=[0.01,0.01,0.01]
+  tags: surface(96)
+- head_freckle_26: V=86 F=96 WT=ok NM=0 B=0 g=0 vol=3.27e-7 bbox=[0.17,-0.28,1.32]..[0.17,-0.27,1.33] size=[0.01,0.01,0.01]
+  tags: surface(96)
+- head_freckle_27: V=86 F=96 WT=ok NM=0 B=0 g=0 vol=3.27e-7 bbox=[0.19,-0.27,1.33]..[0.20,-0.26,1.34] size=[0.01,0.01,0.01]
+  tags: surface(96)
+- head_freckle_28: V=86 F=96 WT=ok NM=0 B=0 g=0 vol=3.27e-7 bbox=[0.22,-0.25,1.32]..[0.23,-0.24,1.33] size=[0.01,0.01,0.01]
+  tags: surface(96)
+- head_fringe_43: V=2082 F=2080 WT=ok NM=0 B=0 g=0 vol=0.021 bbox=[-0.19,-0.39,1.49]..[0.39,-0.02,1.84] size=[0.58,0.37,0.35]
+  tags: bottom(80) loft(1920) top(80)
+- head_fringe_44: V=1442 F=1440 WT=ok NM=0 B=0 g=0 vol=0.00620 bbox=[-0.38,-0.29,1.46]..[-0.12,0.01,1.75] size=[0.26,0.30,0.28]
+  tags: bottom(80) loft(1280) top(80)
+- head_lip_31: V=86 F=96 WT=ok NM=0 B=0 g=0 vol=5.71e-6 bbox=[-0.03,-0.29,1.24]..[0.03,-0.28,1.26] size=[0.07,0.01,0.02]
+  tags: surface(96)
+- head_lock_33: V=204 F=194 WT=ok NM=0 B=0 g=0 vol=0.00471 bbox=[-0.18,0.12,1.24]..[-0.02,0.45,1.86] size=[0.16,0.33,0.62]
+  tags: cap_end(1) cap_start(1) sweep(192)
+- head_lock_34: V=204 F=194 WT=ok NM=0 B=0 g=0 vol=0.00471 bbox=[-0.28,0.11,1.24]..[-0.02,0.39,1.86] size=[0.26,0.28,0.62]
+  tags: cap_end(1) cap_start(1) sweep(192)
+- head_lock_35: V=204 F=194 WT=ok NM=0 B=0 g=0 vol=0.00478 bbox=[-0.36,0.11,1.24]..[-0.03,0.29,1.86] size=[0.33,0.18,0.62]
+  tags: cap_end(1) cap_start(1) sweep(192)
+- head_lock_36: V=204 F=194 WT=ok NM=0 B=0 g=0 vol=0.00493 bbox=[-0.40,0.04,1.24]..[-0.03,0.18,1.86] size=[0.37,0.14,0.62]
+  tags: cap_end(1) cap_start(1) sweep(192)
+- head_lock_37: V=204 F=194 WT=ok NM=0 B=0 g=0 vol=7.08e-4 bbox=[-0.36,-0.19,1.37]..[-0.25,-0.09,1.68] size=[0.11,0.10,0.30]
+  tags: cap_end(1) cap_start(1) sweep(192)
+- head_lock_38: V=204 F=194 WT=ok NM=0 B=0 g=0 vol=0.00471 bbox=[0.02,0.12,1.24]..[0.18,0.45,1.86] size=[0.16,0.33,0.62]
+  tags: cap_end(1) cap_start(1) sweep(192)
+- head_lock_39: V=204 F=194 WT=ok NM=0 B=0 g=0 vol=0.00471 bbox=[0.02,0.11,1.24]..[0.28,0.39,1.86] size=[0.26,0.28,0.62]
+  tags: cap_end(1) cap_start(1) sweep(192)
+- head_lock_40: V=204 F=194 WT=ok NM=0 B=0 g=0 vol=0.00478 bbox=[0.03,0.11,1.24]..[0.36,0.29,1.86] size=[0.33,0.18,0.62]
+  tags: cap_end(1) cap_start(1) sweep(192)
+- head_lock_41: V=204 F=194 WT=ok NM=0 B=0 g=0 vol=0.00493 bbox=[0.03,0.04,1.24]..[0.40,0.18,1.86] size=[0.37,0.14,0.62]
+  tags: cap_end(1) cap_start(1) sweep(192)
+- head_lock_42: V=204 F=194 WT=ok NM=0 B=0 g=0 vol=7.08e-4 bbox=[0.25,-0.19,1.37]..[0.36,-0.09,1.68] size=[0.11,0.10,0.30]
+  tags: cap_end(1) cap_start(1) sweep(192)
+- head_lock_45: V=204 F=194 WT=ok NM=0 B=0 g=0 vol=0.00153 bbox=[-0.15,-0.42,1.48]..[0.14,-0.23,1.74] size=[0.29,0.20,0.25]
+  tags: cap_end(1) cap_start(1) sweep(192)
+- head_lock_46: V=204 F=194 WT=ok NM=0 B=0 g=0 vol=0.00106 bbox=[-0.24,-0.36,1.50]..[-0.10,-0.16,1.73] size=[0.13,0.20,0.23]
+  tags: cap_end(1) cap_start(1) sweep(192)
+- head_lock_47: V=204 F=194 WT=ok NM=0 B=0 g=0 vol=0.00549 bbox=[-0.18,-0.18,1.75]..[0.37,0.00,1.93] size=[0.56,0.18,0.18]
+  tags: cap_end(1) cap_start(1) sweep(192)
+- head_lock_48: V=204 F=194 WT=ok NM=0 B=0 g=0 vol=0.00282 bbox=[-0.05,-0.14,1.78]..[0.39,0.05,1.95] size=[0.44,0.19,0.16]
+  tags: cap_end(1) cap_start(1) sweep(192)
+- head_lock_49: V=204 F=194 WT=ok NM=0 B=0 g=0 vol=8.91e-4 bbox=[-0.13,-0.40,1.52]..[0.27,-0.23,1.72] size=[0.41,0.17,0.20]
+  tags: cap_end(1) cap_start(1) sweep(192)
+- head_lock_50: V=204 F=194 WT=ok NM=0 B=0 g=0 vol=0.00173 bbox=[-0.43,-0.17,1.48]..[-0.22,0.01,1.78] size=[0.22,0.17,0.30]
+  tags: cap_end(1) cap_start(1) sweep(192)
+- head_lock_51: V=204 F=194 WT=ok NM=0 B=0 g=0 vol=0.00173 bbox=[0.22,-0.17,1.48]..[0.43,0.01,1.78] size=[0.22,0.17,0.30]
+  tags: cap_end(1) cap_start(1) sweep(192)
+- head_nose_29: V=162 F=176 WT=ok NM=0 B=0 g=0 vol=4.87e-5 bbox=[-0.03,-0.33,1.31]..[0.03,-0.29,1.35] size=[0.06,0.04,0.04]
+  tags: surface(176)
+- head_smile_30: V=136 F=130 WT=ok NM=0 B=0 g=0 vol=2.10e-5 bbox=[-0.08,-0.30,1.24]..[0.08,-0.28,1.29] size=[0.16,0.02,0.04]
+  tags: cap_end(1) cap_start(1) sweep(128)
+- head_tragus_17: V=86 F=96 WT=ok NM=0 B=0 g=0 vol=1.80e-5 bbox=[0.33,-0.05,1.34]..[0.37,-0.03,1.39] size=[0.04,0.02,0.05]
+  tags: surface(96)
+- head_tragus_3: V=86 F=96 WT=ok NM=0 B=0 g=0 vol=1.80e-5 bbox=[-0.37,-0.05,1.34]..[-0.33,-0.03,1.39] size=[0.04,0.02,0.05]
+  tags: surface(96)
+- legL_seam_82: V=88 F=82 WT=ok NM=0 B=0 g=0 vol=5.68e-6 bbox=[-0.20,-0.04,0.36]..[-0.19,-0.02,0.58] size=[0.02,0.02,0.22]
+  tags: cap_end(1) cap_start(1) sweep(80)
+- legL_trouser_81: V=354 F=352 WT=ok NM=0 B=0 g=0 vol=0.011 bbox=[-0.20,-0.12,0.32]..[-0.00,0.12,0.66] size=[0.20,0.24,0.34]
+  tags: bottom(16) loft(320) top(16)
+- legR_seam_107: V=88 F=82 WT=ok NM=0 B=0 g=0 vol=5.68e-6 bbox=[0.19,-0.04,0.36]..[0.20,-0.02,0.58] size=[0.02,0.02,0.22]
+  tags: cap_end(1) cap_start(1) sweep(80)
+- legR_trouser_106: V=354 F=352 WT=ok NM=0 B=0 g=0 vol=0.011 bbox=[0.00,-0.12,0.32]..[0.20,0.12,0.66] size=[0.20,0.24,0.34]
+  tags: bottom(16) loft(320) top(16)
+- shinL_ankleTrim_86: V=86 F=96 WT=ok NM=0 B=0 g=0 vol=2.10e-4 bbox=[-0.18,-0.07,0.20]..[-0.04,0.07,0.22] size=[0.13,0.15,0.02]
+  tags: surface(96)
+- shinL_calf_83: V=226 F=224 WT=ok NM=0 B=0 g=0 vol=0.00245 bbox=[-0.18,-0.07,0.13]..[-0.04,0.07,0.35] size=[0.14,0.14,0.22]
+  tags: bottom(16) loft(192) top(16)
+- shinL_sock_85: V=86 F=96 WT=ok NM=0 B=0 g=0 vol=0.00126 bbox=[-0.18,-0.07,0.12]..[-0.04,0.07,0.25] size=[0.13,0.15,0.13]
+  tags: surface(96)
+- shinL_turnup_84: V=226 F=224 WT=ok NM=0 B=0 g=0 vol=0.00302 bbox=[-0.21,-0.11,0.27]..[-0.01,0.11,0.37] size=[0.19,0.22,0.10]
+  tags: bottom(16) loft(192) top(16)
+- shinR_ankleTrim_111: V=86 F=96 WT=ok NM=0 B=0 g=0 vol=2.10e-4 bbox=[0.04,-0.07,0.20]..[0.18,0.07,0.22] size=[0.13,0.15,0.02]
+  tags: surface(96)
+- shinR_calf_108: V=226 F=224 WT=ok NM=0 B=0 g=0 vol=0.00245 bbox=[0.04,-0.07,0.13]..[0.18,0.07,0.35] size=[0.14,0.14,0.22]
+  tags: bottom(16) loft(192) top(16)
+- shinR_sock_110: V=86 F=96 WT=ok NM=0 B=0 g=0 vol=0.00126 bbox=[0.04,-0.07,0.12]..[0.18,0.07,0.25] size=[0.13,0.15,0.13]
+  tags: surface(96)
+- shinR_turnup_109: V=226 F=224 WT=ok NM=0 B=0 g=0 vol=0.00302 bbox=[0.01,-0.11,0.27]..[0.21,0.11,0.37] size=[0.19,0.22,0.10]
+  tags: bottom(16) loft(192) top(16)
+- shoeL_boot_89: V=290 F=288 WT=ok NM=0 B=0 g=0 vol=0.00459 bbox=[-0.21,-0.20,0.06]..[-0.02,0.11,0.19] size=[0.19,0.31,0.12]
+  tags: bottom(16) loft(256) top(16)
+- shoeL_collar_92: V=162 F=160 WT=ok NM=0 B=0 g=0 vol=9.34e-4 bbox=[-0.19,-0.05,0.13]..[-0.03,0.12,0.18] size=[0.17,0.17,0.05]
+  tags: bottom(16) loft(128) top(16)
+- shoeL_foxing_88: V=226 F=224 WT=ok NM=0 B=0 g=0 vol=0.00261 bbox=[-0.21,-0.21,0.02]..[-0.01,0.11,0.07] size=[0.20,0.33,0.05]
+  tags: bottom(16) loft(192) top(16)
+- shoeL_heelTab_93: V=48 F=62 WT=ok NM=0 B=0 g=0 vol=3.05e-5 bbox=[-0.13,0.11,0.09]..[-0.09,0.12,0.17] size=[0.03,0.01,0.09]
+  tags: back(1) bevel(24) bevel_corner(32) bottom(1) front(1) left(1) right(1) top(1)
+- shoeL_heel_90: V=162 F=160 WT=ok NM=0 B=0 g=0 vol=0.00129 bbox=[-0.20,0.01,0.07]..[-0.02,0.12,0.18] size=[0.18,0.11,0.10]
+  tags: bottom(16) loft(128) top(16)
+- shoeL_lace_94: V=56 F=50 WT=ok NM=0 B=0 g=0 vol=1.69e-5 bbox=[-0.17,-0.15,0.11]..[-0.06,-0.13,0.14] size=[0.11,0.02,0.03]
+  tags: cap_end(1) cap_start(1) sweep(48)
+- shoeL_lace_95: V=56 F=50 WT=ok NM=0 B=0 g=0 vol=1.69e-5 bbox=[-0.17,-0.12,0.13]..[-0.06,-0.11,0.16] size=[0.11,0.02,0.03]
+  tags: cap_end(1) cap_start(1) sweep(48)
+- shoeL_lace_96: V=56 F=50 WT=ok NM=0 B=0 g=0 vol=1.70e-5 bbox=[-0.17,-0.09,0.14]..[-0.06,-0.08,0.17] size=[0.11,0.02,0.03]
+  tags: cap_end(1) cap_start(1) sweep(48)
+- shoeL_sole_87: V=162 F=160 WT=ok NM=0 B=0 g=0 vol=0.00146 bbox=[-0.20,-0.21,0.00]..[-0.02,0.11,0.04] size=[0.19,0.31,0.04]
+  tags: bottom(16) loft(128) top(16)
+- shoeL_toe_91: V=226 F=224 WT=ok NM=0 B=0 g=0 vol=7.92e-4 bbox=[-0.20,-0.21,0.06]..[-0.02,-0.10,0.12] size=[0.18,0.11,0.06]
+  tags: bottom(16) loft(192) top(16)
+- shoeR_boot_114: V=290 F=288 WT=ok NM=0 B=0 g=0 vol=0.00459 bbox=[0.02,-0.20,0.06]..[0.21,0.11,0.19] size=[0.19,0.31,0.12]
+  tags: bottom(16) loft(256) top(16)
+- shoeR_collar_117: V=162 F=160 WT=ok NM=0 B=0 g=0 vol=9.34e-4 bbox=[0.03,-0.05,0.13]..[0.19,0.12,0.18] size=[0.17,0.17,0.05]
+  tags: bottom(16) loft(128) top(16)
+- shoeR_foxing_113: V=226 F=224 WT=ok NM=0 B=0 g=0 vol=0.00261 bbox=[0.01,-0.21,0.02]..[0.21,0.11,0.07] size=[0.20,0.33,0.05]
+  tags: bottom(16) loft(192) top(16)
+- shoeR_heelTab_118: V=48 F=62 WT=ok NM=0 B=0 g=0 vol=3.05e-5 bbox=[0.09,0.11,0.09]..[0.13,0.12,0.17] size=[0.03,0.01,0.09]
+  tags: back(1) bevel(24) bevel_corner(32) bottom(1) front(1) left(1) right(1) top(1)
+- shoeR_heel_115: V=162 F=160 WT=ok NM=0 B=0 g=0 vol=0.00129 bbox=[0.02,0.01,0.07]..[0.20,0.12,0.18] size=[0.18,0.11,0.10]
+  tags: bottom(16) loft(128) top(16)
+- shoeR_lace_119: V=56 F=50 WT=ok NM=0 B=0 g=0 vol=1.69e-5 bbox=[0.06,-0.15,0.11]..[0.17,-0.13,0.14] size=[0.11,0.02,0.03]
+  tags: cap_end(1) cap_start(1) sweep(48)
+- shoeR_lace_120: V=56 F=50 WT=ok NM=0 B=0 g=0 vol=1.69e-5 bbox=[0.06,-0.12,0.13]..[0.17,-0.11,0.16] size=[0.11,0.02,0.03]
+  tags: cap_end(1) cap_start(1) sweep(48)
+- shoeR_lace_121: V=56 F=50 WT=ok NM=0 B=0 g=0 vol=1.70e-5 bbox=[0.06,-0.09,0.14]..[0.17,-0.08,0.17] size=[0.11,0.02,0.03]
+  tags: cap_end(1) cap_start(1) sweep(48)
+- shoeR_sole_112: V=162 F=160 WT=ok NM=0 B=0 g=0 vol=0.00146 bbox=[0.02,-0.21,0.00]..[0.20,0.11,0.04] size=[0.19,0.31,0.04]
+  tags: bottom(16) loft(128) top(16)
+- shoeR_toe_116: V=226 F=224 WT=ok NM=0 B=0 g=0 vol=7.92e-4 bbox=[0.02,-0.21,0.06]..[0.20,-0.10,0.12] size=[0.18,0.11,0.06]
+  tags: bottom(16) loft(192) top(16)
+diff: +178 parts

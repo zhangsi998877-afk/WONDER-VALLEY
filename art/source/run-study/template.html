@@ -1,0 +1,13 @@
+<!DOCTYPE html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>乐享奇境 · 跑姿试选</title>
+<style>
+*{box-sizing:border-box}body{background:#fbf7ea;color:#194c43;margin:0;font:16px/1.45 'Microsoft YaHei UI',sans-serif}main{max-width:1720px;margin:auto;padding:24px 3vw}
+header,footer,nav,section{display:flex;align-items:center;gap:9px;flex-wrap:wrap}header,footer{justify-content:space-between}h1{font-size:clamp(21px,2.2vw,34px);margin:0;font-weight:850;letter-spacing:.015em}small{display:block;font:700 12px/1.7 Arial;letter-spacing:.21em;color:#a45a2c}button{background:transparent;color:inherit;border:0;cursor:pointer;font-weight:600;line-height:1.3;font-family:inherit;font-size:15px;border-radius:30px;padding:9px 15px;touch-action:manipulation}button:hover{background:#d8e6d5}button:focus-visible{outline:3px solid #dd8834}button[aria-pressed=true],#toggle{background:#1c5a4e;color:#fffdf1}section{border:1px solid #cfdbcf;background:#fffdf5;border-radius:26px;padding:3px;gap:2px}#board{display:block;width:100%;margin:20px 0 16px;border-radius:26px;cursor:grab;touch-action:pan-y}#board:active{cursor:grabbing}footer{gap:12px}p{font-size:14px;color:#597369;margin:14px 0}#solo{min-height:40px}#solo button[aria-pressed=true]{color:#18493d;background:#ffd16b}#step{border:1px solid #bdd0c1}#toggle{min-width:78px}
+@media(max-width:800px){main{padding:15px 12px}header{gap:13px}small{font-size:10px}nav{gap:5px}button{font-size:13px;padding:8px 10px}#board{margin:12px 0;border-radius:16px}p{font-size:12px}}
+@media(orientation:landscape) and (max-height:520px){main{padding:6px 10px}small,p{display:none}h1{font-size:19px}button{font-size:12px;padding:6px 9px}#board{margin:6px 0}#solo{min-height:0}section{padding:2px}header,footer{gap:5px}} 
+@media(max-width:365px){button{padding:7px 8px}main{padding:9px 7px}section{padding:2px}}</style>
+<main><header><div><small>WONDER VALLEY　/　乐享奇境</small><h1>奔跑动作试选</h1></div><nav><section id="sex"></section><section id="angle"></section></nav></header>
+<canvas id="board" aria-label="四套三维跑姿，拖动可旋转视角"></canvas>
+<footer><nav><button id="toggle">暂停</button><button id="step">下一帧</button><section id="speed"></section></nav><section id="solo"></section></footer>
+<p>在画面上左右拖动可旋转视角。按空格暂停，按方向键逐帧查看。选 A 至 D 可单独放大，选「原动作」可回看游戏中的跑姿。</p></main>
+<script>/*RUN*/</script></html>
