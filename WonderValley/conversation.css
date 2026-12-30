@@ -1,0 +1,132 @@
+/* A single in-world conversation, with independent speaker and player columns. */
+#panel.conversation{background:none;pointer-events:none}
+#panel .exchange{
+ --size:clamp(68px,6.6vw,88px);--gap:clamp(14px,1.65vw,26px);
+ width:min(1088px,94vw);bottom:clamp(14px,3.2vh,40px);left:50%;transform:translateX(-50%);
+ display:grid;grid-template-columns:var(--size) minmax(0,1fr) minmax(0,1fr) var(--size);
+ gap:var(--gap);align-items:center;padding:18px 34px 19px 25px;
+ max-height:58vh;overflow:auto;touch-action:pan-y;scrollbar-width:thin;
+ background:linear-gradient(104deg,#fff9e9 2%,#fffdf3 52%,#f3f9eb);
+ border:2px solid #fffee8;box-shadow:0 6px 0 #65472a33,0 14px 40px #16372140;
+ border-radius:28px;color:#163f36;pointer-events:auto
+}
+.exchange .badge{display:grid;justify-items:center;align-items:center;align-self:center}
+.exchange .badge .face{width:var(--size);height:var(--size);background:linear-gradient(#fffde9,var(--tint) 85%);box-shadow:0 0 0 3px #fff,0 3px 9px #60432242}
+.exchange .badge strong{font-size:15px;color:#fff;background:var(--accent);border:2px solid #fffbed;line-height:1.2;padding:4px 14px;border-radius:24px;margin-top:-12px;z-index:1;box-shadow:0 2px 4px #734a2022}
+.exchange .badge:last-child{--accent:#21674e;--tint:#b9dfae}
+.exchange .badge:last-child strong{min-width:53px;text-align:center}
+.exchange .npc-text{min-width:0}
+.exchange header,.exchange .guide,.exchange .hold{display:flex;align-items:center;gap:12px;flex-wrap:wrap;font-size:14px;color:var(--accent)}
+.exchange header{min-height:26px;gap:6px 16px}
+.exchange .line{font:800 clamp(21px,2.05vw,28px)/1.15 'Trebuchet MS','Microsoft YaHei UI',sans-serif;letter-spacing:-.02em;margin:5px 0 7px;text-wrap:balance}
+.exchange .muted,.exchange .detail,.exchange .feedback{font-size:14px;font-weight:600;line-height:1.5;color:#466357}
+.exchange .feedback{color:var(--accent);margin-top:6px}
+.exchange .speaking-goal{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px;font-size:14px;color:#246351}
+.speaking-goal b{background:#e1efda;border-radius:16px;padding:4px 11px;font-size:13px}
+.speaking-goal span{font-weight:700}
+.exchange .sub-with-reader{display:flex;align-items:center;flex-wrap:wrap;gap:3px 10px}
+.exchange button.subtitle-reader{flex:none;background:#e7f2e3;color:#226950;box-shadow:none;border:0;min-height:28px;padding:4px 9px;font-size:13px;gap:4px}
+.exchange .subtitle-reader svg{width:15px;height:15px}
+.exchange button.subtitle-reader:hover{background:#d2e9d4}
+.exchange .my-turn{padding:3px 0 3px var(--gap);border-left:1px solid #cedccb;min-height:88px;display:grid;align-content:center;gap:9px}
+.exchange .row{gap:8px;margin:0}
+.exchange button,.exchange .row button,.exchange summary{min-height:38px;padding:7px 13px;font-size:14px;font-weight:700;gap:6px}
+.exchange button.good{background:#1a7056;box-shadow:0 2px 0 #0a493b}
+.exchange .row input{height:42px;background:#fffef9;user-select:text;font-size:15px}
+.exchange form button.good{min-width:65px;height:40px}
+.exchange .row button.flat{padding-inline:6px}
+.exchange .row svg{height:18px;width:18px}
+.exchange .topics{position:static;margin:0}
+.exchange .topics summary{min-height:27px;padding:3px 8px;background:#efe6d3;font-size:12px;color:#6e5036}
+.exchange .topics[open]{flex-basis:100%}
+.exchange .topics .row{display:flex;gap:4px;margin-top:5px}
+.exchange .topics button,.exchange .guide button,.exchange .hold button{min-height:30px;padding:5px 9px;font-size:13px}
+.exchange .guide,.exchange .hold{margin-top:9px;gap:7px}
+.exchange .guide{color:#195b54}
+.exchange .guide img{width:31px;height:31px}
+.exchange .note{margin:0;padding:6px 10px;font-size:14px}
+.exchange button.x{right:7px;top:6px;min-height:30px;height:30px;width:30px;padding:0;font-size:22px;color:#536352}
+.exchange button.replay-icon{min-height:32px;height:32px;width:32px;padding:6px}
+.exchange .heard{min-width:0;overflow-wrap:anywhere}
+.destinations button:has(small){display:flex;flex-direction:column;gap:0;line-height:1.25}
+.destinations button small{font-size:12px;opacity:.85;font-weight:600}
+@media(max-width:1020px){
+ #panel .exchange{--size:62px;--gap:12px;padding:14px 30px 14px 16px;width:96vw}
+ .exchange .row button{font-size:13px;gap:4px;padding-inline:10px}
+ .exchange .row{gap:5px}
+ .exchange .badge strong{font-size:13px;padding:3px 10px}
+}
+@media(max-width:844px){
+ #panel .exchange{--size:56px;grid-template-columns:var(--size) minmax(0,1fr) var(--size);gap:9px 14px;bottom:12px;max-height:60vh}
+ .exchange .badge:first-of-type{grid-row:1;grid-column:1}
+ .exchange .npc-text{grid-row:1;grid-column:2/4;padding-right:6px}
+ .exchange .my-turn{grid-row:2;grid-column:1/3;min-height:0;padding:0;border:0;gap:7px}
+ .exchange .badge:last-child{grid-row:2;grid-column:3}
+ .exchange .line{font-size:20px;margin:2px 0 4px}
+ .exchange .muted,.exchange .detail,.exchange .feedback{font-size:13px;margin:0}
+ .exchange .my-turn .row{justify-content:flex-end}
+ .exchange .row input{height:38px}
+ .exchange form button.good{height:36px;min-width:56px}
+ .exchange .row button{min-height:35px;padding:6px 9px}
+}
+@media(max-width:530px){
+ #panel .exchange{--size:48px;gap:11px 12px;padding:13px;border-radius:20px}
+ .exchange .npc-text{padding-right:12px}
+ .exchange .badge strong{font-size:12px;margin-top:-6px;padding:2px 8px}
+ .exchange .row button{font-size:12px;padding:5px 7px}
+ .exchange .row button.flat{padding:4px}
+ .exchange .line{font-size:18px}
+ .exchange .row svg{width:15px;height:15px}
+ .exchange .my-turn .row{justify-content:flex-start}
+}
+@media(max-height:510px) and (min-width:620px){
+ #panel .exchange{--size:48px;grid-template-columns:48px minmax(0,1fr) minmax(0,1.2fr) 48px;gap:9px;bottom:6px;padding:7px 25px 8px 11px;border-radius:18px}
+ .exchange .npc-text,.exchange .my-turn,.exchange .badge:last-child{grid-area:auto}
+ .exchange .line{font-size:17px;margin:2px 0}
+ .exchange .row button{font-size:12px;padding:4px 7px;min-height:33px}
+ .exchange .my-turn .row{justify-content:flex-start}
+ .exchange .row input{height:36px}
+ .exchange .badge strong{font-size:12px;padding:2px 7px}
+ .exchange .my-turn .row svg{display:none}
+}
+
+.exchange .last-answer{justify-self:end;max-width:100%;color:#19614d;font:700 16px/1.3 'Trebuchet MS',sans-serif;background:#ddf1dc;border-radius:13px 13px 3px 13px;padding:5px 13px;overflow-wrap:anywhere}
+.exchange .my-turn{min-width:0;grid-template-columns:minmax(0,1fr)}
+.exchange .nest-preview{float:right;width:clamp(52px,6vw,78px);aspect-ratio:1;object-fit:contain;margin-left:8px;border-radius:16px;background:#f7ecd0}
+#hud #storyHint{position:absolute;transform:translate(-50%,-100%);padding:8px 14px;gap:7px;border:2px solid white;border-radius:20px;background:#fff8df;color:#674220;font-size:14px;white-space:nowrap;box-shadow:0 3px 12px #36250742;pointer-events:auto}
+#storyHint:after{content:"";position:absolute;width:12px;height:12px;left:calc(50% - 6px);bottom:-7px;transform:rotate(45deg);border:solid white;border-width:0 2px 2px 0;background:#fff8df}
+#storyHint svg,.exchange .tale-link svg{width:17px;height:17px}
+.exchange button.tale-link,.exchange .npc-text button.tale-pick{background:#ffe8a7;color:#644019;min-height:28px;font-size:13px;padding:5px 10px;box-shadow:0 2px 0 #deae5d}
+.exchange .npc-text .tale-pick{margin:8px 0 3px}
+.tale-book,.field-book{margin-block:14px;border:1px solid #e3cca1;background:#fff4d8;border-radius:18px;padding:12px 16px}
+.tale-book summary,.field-book summary{cursor:pointer;font-weight:800;color:#714820}
+.tale-entry{display:flex;align-items:center;gap:14px;padding-top:12px}
+.tale-entry img.face{flex:none;width:44px;height:44px;background:#ffe09c}
+.tale-entry small{display:block;font-size:14px;color:#536754;margin-top:3px}
+#hud #fieldCue{left:50%;top:clamp(82px,12vh,114px);transform:translateX(-50%);display:grid;gap:3px;text-align:center;color:#fff9e8;background:#12453af0;border:2px solid #fff0bf;border-radius:23px;padding:11px 22px;box-shadow:0 4px 14px #17332d40;max-width:min(420px,88vw);width:max-content;line-height:1.3}
+#fieldCue b{font:800 19px/1.2 'Trebuchet MS',sans-serif}
+#fieldCue small{color:#ffdf82;font-size:14px}
+.exchange .outing-label{padding:4px 12px;background:#d7edcd;border-radius:15px;color:#266342;margin-right:8px}
+.field-entry{display:flex;align-items:baseline;gap:14px;margin-top:12px}
+.field-entry small{flex:1;color:#47614f}
+.field-book strong{color:#177355;font-size:14px}
+@media(max-height:480px),(max-width:660px){#hud #fieldCue{top:64px;padding:7px 14px}#fieldCue b{font-size:16px}#fieldCue small{font-size:12px}}
+.travel-tabs{display:flex;gap:4px;background:#e4dbb8;padding:4px;border-radius:20px}
+.travel-tabs button{flex:1;box-shadow:none;border:0;background:none;color:#72502e;font-size:15px;min-height:36px;padding:5px}
+.travel-tabs button.on{background:#167568;color:#fffbe4;border-radius:17px}
+.map .map-layout p{margin:7px 0 9px}
+.map .destinations button small{white-space:nowrap}
+@media (max-height:680px){.map .map-layout .destinations button{min-height:36px;padding:4px 2px}.map .travel-tabs button{min-height:30px}}
+@media (max-width:500px){.map .destinations button small{font-size:10px}}
+.map .destinations.activities{gap:5px}
+.map .activities button{padding:5px 3px;min-height:40px}
+@media(min-width:691px) and (min-height:481px){
+ .map .activities button:last-child{grid-column:span 2}
+}
+@media(max-height:680px) and (min-width:691px){
+ .map .activities{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .map .activities button:last-child{grid-column:span 3}
+ .map .activities button small{font-size:10px}
+}
+.map .activities button.linked-activity{background:#d3eddb;color:#14523e}
+.map .activities button.linked-activity small{color:#11634b;overflow:hidden;text-overflow:ellipsis;max-width:100%}

@@ -1,0 +1,29 @@
+{
+  "name": "wondervalley",
+  "version": "0.1.0",
+  "description": "乐享奇境 · 溪湾小镇电脑验收版",
+  "scripts": {
+    "test": "node build.cjs && node menu.cjs && node starts.cjs && node check.cjs play.cjs && node check.cjs extra.cjs && node check.cjs places.cjs && node check.cjs wilds.cjs",
+    "test:release": "node build.cjs && node release-safety.cjs && node static-check.cjs && node check.cjs tutorial-check.cjs && node check.cjs grade-check.cjs && node check-release.cjs",
+    "test:outings": "node build.cjs && node check.cjs outing-check.cjs && node check.cjs outing-audio.cjs && node check.cjs trails-check.cjs && node check.cjs carnival-check.cjs",
+    "test:stories": "node build.cjs && node check.cjs rounds.cjs && node check.cjs stories.cjs",
+    "test:music": "node build.cjs && node music.cjs",
+    "test:course": "node build.cjs && node course.cjs && node check.cjs library-check.cjs && node check.cjs hands-check.cjs",
+    "test:build": "node build.cjs && node check.cjs construction.cjs",
+    "test:home": "node build.cjs && node check.cjs house.cjs",
+    "test:guest": "node build.cjs && node check.cjs guest.cjs",
+    "test:dialogue": "node build.cjs && node check.cjs narration.cjs && node check.cjs npc-lines.cjs && node paired-voices.cjs && node check.cjs guide-check.cjs && node check.cjs fairy-voice.cjs && node check.cjs neighbors.cjs",
+    "sync:books": "node sync-books.cjs",
+    "build": "node build.cjs",
+    "start": "python local.py"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "UNLICENSED",
+  "type": "commonjs",
+  "dependencies": {
+    "esbuild": "^0.28.2",
+    "three": "^0.180.0"
+  },
+  "private": "true"
+}

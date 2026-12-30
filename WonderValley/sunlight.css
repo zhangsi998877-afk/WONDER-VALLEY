@@ -1,0 +1,44 @@
+/* Ivory enamel, honey trim and bottle-green lettering from the station sign. */
+#hud #profile,#hud #top button,#hud #tools>button,#hud #pack summary,#hud #jump,#hud #actions button,.story-place,.story-stock {
+ background:linear-gradient(#fffef2,#fff0c9);color:#154739;
+ box-shadow:inset 0 0 0 1px #fffdf3,0 3px 0 #c99859,0 6px 14px #432a1733;
+ text-shadow:0 1px 0 #ffffff80;
+}
+#hud #profile em{color:#978258}
+#hud #profile svg,.story-place svg{color:#c67619}
+#hud #actions #talkBtn,#hud #actions #prompt,#hud #tools>button,#hud #jump {
+ background:linear-gradient(#ffeb99,#ffc953);
+ box-shadow:inset 0 0 0 1px #fff3bf,0 3px 0 #b77935,0 7px 17px #54271133;
+}
+#hud #pack[open] summary,#hud #top button:hover,#hud #profile:hover{background:linear-gradient(#fff2af,#ffd272)}
+#panel.modal:not(.profile) .card:not(.talk),#editor .card{
+ background:linear-gradient(148deg,#fffdf2,#fff7e1 85%,#fff0cc);
+ box-shadow:inset 0 0 0 2px #fffefa,inset 0 0 0 5px #edcf924d,0 5px 0 #c59554,0 14px 38px #09292a52;
+}
+#panel.modal:not(.profile) .card h2{color:#164d40}
+#panel.modal:not(.profile) .card button.good,#panel.modal:not(.profile) .card button.sel,#editor button.good {
+ background:linear-gradient(#228668,#10614d);color:#fffcec;box-shadow:inset 0 1px 1px #6fba8b,0 3px 0 #0b4838;
+}
+#panel.heroes .players button{background:linear-gradient(#fff8da38,#fff9d8a1 88%),url(palette/horizon.jpg) 42% 70%/auto 100%;overflow:hidden}
+#panel.heroes .players button+button{background-position:72% 70%}
+#panel.heroes .players button span{padding:1px 14px;background:#fff9e6ed;border-radius:20px;color:#194636}
+#panel.heroes .players button[aria-pressed=true]{box-shadow:inset 0 0 0 2px #126b52}
+#panel.heroes .players button:before{background:radial-gradient(ellipse,#56371970,transparent 72%)}
+#hud #top{gap:7px;background:none;box-shadow:none}
+#hud.roaming #actions button[data-a=helpTalk],#hud.roaming #tools button[data-a=build]{
+ background:linear-gradient(#fffef2,#fff0c9);color:#154739;box-shadow:0 3px 0 #c99859,0 6px 14px #432a1733;
+}
+#hud.roaming #actions #talkBtn,#hud.roaming #actions #prompt{color:#154739;text-shadow:none}
+#keyHints{
+ position:absolute;left:4px;bottom:calc(100% + 11px);display:flex;gap:12px;
+ pointer-events:none;white-space:nowrap;font-size:12px;font-weight:500;
+ color:#fffbe9;opacity:.76;text-shadow:0 1px 3px #18321be6,0 0 2px #18321b99
+}
+#keyHints span{display:flex;align-items:center;gap:5px}
+#keyHints kbd{
+ font:600 11px/16px Arial,sans-serif;text-align:center;min-width:18px;
+ padding:0 4px;border:1px solid #fffbe9ad;border-radius:5px;background:#15392e45
+}
+#pack[open]~#keyHints{display:none}
+@media(pointer:coarse),(max-width:690px){#keyHints{display:none}}
+@media(max-width:600px){#hud #top{gap:3px}#hud #top button,#hud #top #stock{width:37px;min-height:37px;padding:0}}

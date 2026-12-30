@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no"><title>乐享奇境 · 溪湾小镇</title><style>/*STYLE*/</style></head>
+<body>
+<canvas id="world"></canvas>
+<div id="hud" hidden>
+<button id="fieldCue" hidden></button>
+<button id="storyHint" hidden data-a="storyHint"></button>
+<button id="profile" data-a="profile" title="切换档案"><span data-icon="sun"></span><strong id="where">溪湾庭院</strong><em>/</em><span id="chapter">木匠委托</span></button>
+<div id="top">
+<button data-a="inventory" id="stock" title="背包 · Tab" aria-label="背包"><span data-icon="cube"></span><span id="supply">专料　0 / 4</span></button>
+<button id="mini" data-a="map" title="世界地图 · M" aria-label="世界地图"><span data-icon="map"></span></button>
+<button data-a="journal" title="成长手账" aria-label="成长手账" data-icon="book"></button><button data-a="shot" title="风景明信片" aria-label="风景明信片" data-icon="camera"></button><button data-a="settings" title="设置" aria-label="设置" data-icon="settings"></button></div>
+<div id="label" hidden></div>
+<div id="actions">
+<button data-a="helpTalk" aria-label="小乐帮忙" title="小乐帮忙"><span data-icon="spark"></span>小乐帮忙</button>
+<button id="prompt" data-a="interact"></button>
+<button data-a="talk" id="talkBtn" title="英语交流 · V"><span data-icon="mic"></span>和 Benny 说话</button>
+</div>
+<div id="tools">
+<button data-a="build" title="自由建造 · B"><span data-icon="build"></span>建造</button>
+<details id="pack"><summary aria-label="快捷工具" title="快捷工具"><span data-icon="grid"></span></summary><div id="hot"></div></details>
+<div id="keyHints" role="group" aria-label="快捷键提示">
+ <span id="viewHint"><kbd>F</kbd>切换视角</span>
+ <span><kbd>Shift</kbd>奔跑</span>
+</div>
+</div>
+<div id="touch"><div id="pad"><i></i></div><button id="jump" data-a="jump">跳</button></div>
+</div>
+<div id="editor" hidden></div>
+<main id="welcome" aria-label="主界面">
+ <div class="sunbeams" aria-hidden="true"></div>
+ <div class="title-block">
+  <header>
+   <h1 aria-label="乐享奇境"><span>乐</span><span>享</span><span>奇</span><span>境</span>
+    <svg class="shoot" viewBox="0 0 72 55" aria-hidden="true"><path fill="#90c941" d="M33 51Q-2 44 6 13Q36 15 33 51"/><path fill="#cbe953" d="M34 47Q30 8 68 5Q67 35 34 47"/><path d="M33 51Q37 33 54 20M33 51Q26 34 17 27" stroke="#538331" stroke-width="4" fill="none" stroke-linecap="round"/></svg>
+   </h1>
+   <div class="wordmark" lang="en">Wonder Valley</div>
+  </header>
+  <div class="journey">
+   <button data-a="play" id="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4Q5 1 8 2.7L21 10Q24 12 21 14L8 21.3Q5 23 5 20Z" fill="currentColor"/></svg><strong>开始旅程</strong></button>
+   <div class="menu-pair">
+    <button data-a="profile"><span data-icon="map"></span>旅行档案</button>
+    <button data-a="settings"><span data-icon="settings"></span>游戏设置</button>
+   </div>
+   <button id="start-place" data-a="starts" aria-haspopup="dialog"><span id="save-place"></span><b>选择起点 <svg viewBox="0 0 16 16" aria-hidden="true"><path d="m5 3 5 5-5 5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></b></button>
+  </div>
+ </div>
+ <nav aria-label="旅行记录与管理">
+  <button data-a="course" id="course" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 15 8.5 22 9.5 17 14.4 18.2 21.5 12 18.1 5.8 21.5 7 14.4 2 9.5 9 8.5Z" stroke="currentColor" fill="none" stroke-width="2" stroke-linejoin="round"/></svg><span>学习词库</span></button>
+  <button data-a="heroes"  id="pick-hero" aria-haspopup="dialog"><span id="player-icon"></span>选择角色</button>
+  <button data-a="journal"><span data-icon="book"></span>成长手账</button>
+  <button data-a="parent"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 3.8 5v6c0 5.2 4.1 9.1 8.2 11 4.1-1.9 8.2-5.8 8.2-11V5Z M8.6 11.8l2.4 2.4 4.7-5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>家长管理</button>
+ </nav>
+</main>
+<div id="panel" hidden></div>
+<aside id="tutorial" aria-label="小乐的新手引导" hidden>
+ <header><span class="tutor-face"></span><div><strong>小乐带你玩</strong><span class="tutor-count"></span><div class="tutor-track" aria-hidden="true"><i></i><i></i><i></i><i></i></div></div>
+ <button data-a="skipTutorial" type="button">跳过</button></header>
+ <div class="tutor-tip" aria-live="polite" aria-atomic="true"></div>
+ <button data-a="nextTutorial" type="button">下一步</button>
+</aside>
+<div id="toast" role="status" hidden></div>
+<div id="storageNotice" role="alert" hidden></div>
+<dialog id="saveConflict" class="recovery">
+ <h2>这个档案已在另一个窗口更新</h2>
+ <p>为保留最新进度，本页已暂停写入。请在另一个窗口继续玩，或关闭它后重新载入。重新载入会放弃本页尚未保存的操作。</p>
+ <button class="good" type="button">重新载入最新档案</button>
+</dialog>
+<div id="bootError" class="recovery" role="alert" hidden>
+ <h2>暂时无法打开小镇</h2>
+ <p>游戏需要 WebGL 2 才能显示三维画面。请在 Chrome 或 Edge 中开启图形加速，重启浏览器后再试。</p>
+ <button class="good" type="button">重新加载</button>
+</div>
+<div id="loading" role="status" hidden>正在走进溪湾小镇…</div>
+<script>/*GAME*/</script></body></html>

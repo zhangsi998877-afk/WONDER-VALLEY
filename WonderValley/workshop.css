@@ -1,0 +1,51 @@
+.outdoor.shelf{width:228px;max-height:calc(100% - 28px);padding:13px}
+.shelf-tabs{display:flex;background:#eee5cf;border-radius:15px;padding:3px;gap:2px;margin-top:7px}
+.shelf-tabs button{flex:1;padding:7px 0;background:none;color:#78563f;box-shadow:none;font-size:14px;border:0}
+.shelf-tabs .on{background:#22695c;color:#fffdef;box-shadow:0 2px 3px #0a42252b}
+.outdoor.shelf .grid{margin:10px 0 0;gap:7px}
+.outdoor.shelf .grid button{position:relative;font-size:14px;padding:8px 0}
+.houses.shelf .grid .miniature{width:82px;height:71px;object-fit:contain}
+.parts.shelf .grid .miniature{height:55px;width:65px}
+.shelf .grid .sealed{background:linear-gradient(#fff6de,#f4e0c3)}
+.sealed small{display:inline-flex;align-items:center;gap:5px;font-size:11px;color:#724218;line-height:18px}
+.sealed i{display:inline-block;position:relative;border-radius:2px;background:currentColor;width:9px;height:7px;margin-top:3px}
+.sealed i:before{content:"";position:absolute;left:1px;bottom:5px;width:7px;height:7px;border:1.6px solid;border-radius:5px;box-sizing:border-box}
+.work-info,.work-slip{display:flex;align-items:center;gap:12px}
+.work-info{text-align:left;line-height:1.7;font-size:14px;max-width:410px;margin-bottom:12px}
+.work-info b{font-size:17px}
+.work-info img{width:62px;height:62px;background:#ffdc9e;border-radius:50%}
+.work-slip{border-top:1px solid #e3d6ba;margin-top:10px;padding-top:8px;justify-content:space-between}
+.work-slip .detail{font-size:14px;color:var(--accent)}
+.exchange .work-slip button{padding:6px 12px;font-size:13px;white-space:nowrap}
+@media(min-width:691px){
+ .outdoor.shelf~.dock{left:calc(50% + 102px);max-width:calc(100vw - 280px)}
+}
+@media(max-width:959px),(max-height:559px){
+ .outdoor.shelf{width:181px;padding:9px}
+ .outdoor.shelf .grid button{font-size:13px;padding:4px 0}
+ .outdoor.shelf .grid .miniature{width:61px;height:45px}
+ .shelf-tabs button{font-size:13px;padding:6px 0}
+}
+@media(max-width:690px){
+ .outdoor.shelf{width:146px}
+ .outdoor.shelf strong{font-size:12px}
+ .outdoor.shelf .grid button{font-size:12px}
+ .outdoor.shelf .grid .miniature{height:36px}
+}
+@media(max-aspect-ratio:4/5) and (max-width:690px){
+ .outdoor.shelf{width:calc(100vw - 20px);max-height:none}
+ .outdoor.shelf strong{display:none}
+ .shelf-tabs{margin:0}
+ .outdoor.shelf .grid{margin-top:5px}
+ .outdoor.shelf .grid button{width:76px}
+ .outdoor.shelf .grid .miniature{height:40px}
+ .work-info img{width:42px;height:42px}
+ .work-info b{font-size:15px}
+}
+@media(max-height:480px) and (min-width:691px){
+ .outdoor.shelf strong{display:none}
+ .shelf-tabs{margin-top:0}
+ .outdoor.shelf .grid{margin-top:6px;gap:4px}
+ .outdoor.shelf .grid .miniature{height:38px}
+ .outdoor.shelf .grid button{gap:0}
+}
