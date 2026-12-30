@@ -1,0 +1,11 @@
+# The game bundles source files verbatim. Preserve their bytes across clones.
+* -text
+*.dll binary
+*.glb binary
+*.fst binary
+*.mdl binary
+*.dubm binary
+*.mat binary
+*.jpg binary
+*.webp binary
+*.mp3 binary

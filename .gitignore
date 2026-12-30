@@ -1,0 +1,37 @@
+# Local installs, secrets and temporary output
+node_modules/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+/tmp/
+
+# Root-level handoff packages, review materials and recordings
+/*.zip
+/*.wav
+/*.mp3
+/*.mp4
+/乐享奇境-执行方案与UI/
+/Q01-鸟屋安放评审/
+/乐享奇境-需求决策与边界.md
+/乐享奇境-优化提示词.md
+
+# Track the current game art and the assets used by pack.py.
+/art/*
+!/art/全场景美术交接.md
+!/art/proofs/
+/art/proofs/*
+!/art/proofs/全场景/
+!/art/source/
+/art/source/*
+!/art/source/全场景图集.html.in
+!/art/source/travellers/
+!/art/source/run-study/
+!/art/models/
+/art/models/*.zip
